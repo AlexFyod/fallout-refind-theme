@@ -1,6 +1,6 @@
 # Attribution and artwork rights
 
-- **Fallout GRUB theme** by Andrei Shevchuk, copyright 2017. The source repository includes an MIT notice, reproduced in [LICENSE-GRUB.txt](LICENSE-GRUB.txt). The original background and the Fixedsys master came from that checkout. [Source repository](https://github.com/shvchk/fallout-grub-theme)
+- **Fallout GRUB theme** by Andrei Shevchuk, copyright 2017. The source repository includes an MIT notice, reproduced in [LICENSE](LICENSE). The original background and the Fixedsys master came from that checkout. [Source repository](https://github.com/shvchk/fallout-grub-theme)
 - **rEFInd Regular** by Munlik, with later contributions in the bobafetthotmail fork. The conversion uses its profile and filename inventory and adapts icon artwork. Its bundled license file identifies terms for Source Code Pro, Ubuntu Mono, and Nimbus. The conversion uses Fixedsys in place of those fonts. [Reference repository](https://github.com/bobafetthotmail/refind-theme-regular)
 - **Fixedsys Excelsior** by Darien Valentine. The installed atlas comes from the GRUB theme’s PF2 bitmap. The creator describes Fixedsys Excelsior as free to use and alter and explains the history of the ASCII letterforms. [Author’s statement](https://github.com/kika/fixedsys/issues/21)
 

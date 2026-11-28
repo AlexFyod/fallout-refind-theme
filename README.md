@@ -88,4 +88,4 @@ The installer tests use mock EFI directories. [Conversion notes](CONVERSION_NOTE
 
 ## License and artwork
 
-This is an independent fan project. The original GRUB theme’s MIT copyright and permission notice is included. The Fallout artwork and branding, fonts, and third-party logos have separate rights and terms. The attribution files document the sources and the terms known for individual assets. [Upstream MIT notice](LICENSE-GRUB.txt) · [Artwork attribution](ATTRIBUTION.md) · [Per-icon provenance](masters/icons/provenance.json)
+This is an independent fan project. MIT covers the project’s original code and documentation, and the license file also preserves the upstream GRUB theme’s MIT notice. The Fallout artwork and branding, fonts, and third-party logos have separate rights and terms. The attribution files document the sources and terms known for individual assets. [MIT license](LICENSE) · [Artwork attribution](ATTRIBUTION.md) · [Per-icon provenance](masters/icons/provenance.json)
