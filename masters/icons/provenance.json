@@ -1,0 +1,1051 @@
+{
+  "arrow_left.png": {
+    "master": "reference/arrow_left.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/arrow_left.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "arrow_right.png": {
+    "master": "reference/arrow_right.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/arrow_right.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "func_about.png": {
+    "master": "reference/func_about.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/func_about.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "func_bootorder.png": {
+    "master": "reference/func_bootorder.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/func_bootorder.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "func_csr_rotate.png": {
+    "master": "reference/func_csr_rotate.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/func_csr_rotate.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "func_exit.png": {
+    "master": "reference/func_exit.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/func_exit.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "func_firmware.png": {
+    "master": "reference/func_firmware.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/func_firmware.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "func_hidden.png": {
+    "master": "reference/func_hidden.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/func_hidden.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "func_reset.png": {
+    "master": "reference/func_reset.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/func_reset.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "func_shutdown.png": {
+    "master": "reference/func_shutdown.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/func_shutdown.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "os_alpine.png": {
+    "master": "reference/os_alpine.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_alpine.svg",
+    "identity": "Alpine Linux",
+    "visual_reference": "https://www.alpinelinux.org/",
+    "artwork": "Mountain peaks in a hexagonal badge.",
+    "category": "brand or historical variant"
+  },
+  "os_altlinux.png": {
+    "master": "reference/os_altlinux.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_altlinux.svg",
+    "identity": "ALT Linux",
+    "visual_reference": "https://docs.altlinux.org/",
+    "artwork": "Historical ALT penguin illustration.",
+    "category": "brand or historical variant"
+  },
+  "os_android.png": {
+    "master": "reference/os_android.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_android.svg",
+    "identity": "Android",
+    "visual_reference": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+    "artwork": "Robot head with antennae.",
+    "category": "brand or historical variant"
+  },
+  "os_antergos.png": {
+    "master": "reference/os_antergos.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_antergos.svg",
+    "vector_license": "http://creativecommons.org/licenses/by/4.0/",
+    "identity": "Antergos",
+    "visual_reference": "https://endeavouros.com/about-us/",
+    "artwork": "Archived rounded triangular sail emblem shown in the successor project's history.",
+    "category": "brand or historical variant",
+    "brand_terms": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "os_apricity.png": {
+    "master": "reference/os_apricity.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_apricity.svg",
+    "identity": "Apricity OS",
+    "visual_reference": "https://distrowatch.com/table.php?distribution=apricity",
+    "artwork": "Archived circular spiral.",
+    "category": "brand or historical variant"
+  },
+  "os_arch.png": {
+    "master": "reference/os_arch.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_arch.svg",
+    "identity": "Arch Linux",
+    "visual_reference": "https://archlinux.org/art/",
+    "artwork": "Pointed A with a cutout arch and diagonal notches.",
+    "category": "brand or historical variant"
+  },
+  "os_artix.png": {
+    "master": "reference/os_artix.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_artix.svg",
+    "identity": "Artix Linux",
+    "visual_reference": "https://gitea.artixlinux.org/artix/artwork/src/branch/master/logo/Signet_ColorFull.svg",
+    "artwork": "Faceted triangular signet.",
+    "category": "brand or historical variant"
+  },
+  "os_astos.png": {
+    "master": "reference/os_astos.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_astos.svg",
+    "identity": "astOS",
+    "visual_reference": "https://github.com/lambdanil/astOS/blob/main/logo.jpg",
+    "artwork": "Arch Snapshot Tree OS mascot with linked nodes.",
+    "category": "brand or historical variant"
+  },
+  "os_batocera.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Batocera.linux",
+    "visual_reference": "https://wiki.batocera.org/license",
+    "artwork": "Joysticked arcade emblem in an inverted triangle, redrawn in green.",
+    "category": "brand or historical variant"
+  },
+  "os_bedrock.png": {
+    "master": "reference/os_bedrock.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_bedrock.svg",
+    "identity": "Bedrock Linux",
+    "visual_reference": "https://bedrocklinux.org/",
+    "artwork": "Angular B monogram.",
+    "category": "brand or historical variant"
+  },
+  "os_blackarch.png": {
+    "master": "reference/os_blackarch.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_blackarch.svg",
+    "identity": "BlackArch Linux",
+    "visual_reference": "https://blackarch.org/",
+    "artwork": "Arch silhouette with inner BlackArch detail.",
+    "category": "brand or historical variant"
+  },
+  "os_cachyos.png": {
+    "master": "reference/os_cachyos.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_cachyos.svg",
+    "identity": "CachyOS",
+    "visual_reference": "https://wiki.cachyos.org/",
+    "artwork": "Faceted C and three graduated dots. See also the artwork by ptr1337 on Wikimedia Commons.",
+    "category": "brand or historical variant",
+    "brand_terms": "https://commons.wikimedia.org/wiki/File%3ACachyOS_Logo.svg"
+  },
+  "os_cent.png": {
+    "master": "reference/os_cent.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_cent.svg",
+    "identity": "CentOS",
+    "visual_reference": "https://www.centos.org/legal/trademarks/",
+    "artwork": "Four-way geometric windmill.",
+    "category": "brand or historical variant"
+  },
+  "os_chakra.png": {
+    "master": "reference/os_chakra.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_chakra.svg",
+    "vector_license": "http://creativecommons.org/licenses/by/3.0/",
+    "identity": "Chakra GNU/Linux",
+    "visual_reference": "https://distrowatch.com/table.php?distribution=chakra",
+    "artwork": "Archived six-bladed pinwheel. Themed vector retains the circular surround.",
+    "category": "brand or historical variant"
+  },
+  "os_chrome.png": {
+    "master": "reference/os_chrome.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_chrome.svg",
+    "identity": "ChromeOS",
+    "visual_reference": "https://www.google.com/chrome/",
+    "artwork": "Chrome emblem with three curved segments and a circular hub.",
+    "category": "brand or historical variant"
+  },
+  "os_clover.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Clover Bootloader",
+    "visual_reference": "https://github.com/CloverHackyColor/CloverBootloader",
+    "artwork": "Four-leaf clover redrawn with a broad stem and open leaf shapes.",
+    "category": "brand or historical variant"
+  },
+  "os_core.png": {
+    "master": "reference/os_core.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_core.svg",
+    "identity": "CoreOS Container Linux",
+    "visual_reference": "https://commons.wikimedia.org/wiki/File%3ACoreOS.svg",
+    "artwork": "Historical concentric CoreOS glyph.",
+    "category": "brand or historical variant"
+  },
+  "os_crunchbang.png": {
+    "master": "reference/os_crunchbang.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_crunchbang.svg",
+    "identity": "CrunchBang",
+    "visual_reference": "https://crunchbang.org/",
+    "artwork": "Hash and exclamation mark.",
+    "category": "brand or historical variant"
+  },
+  "os_debian.png": {
+    "master": "reference/os_debian.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_debian.svg",
+    "identity": "Debian",
+    "visual_reference": "https://www.debian.org/logos/",
+    "artwork": "Open Use swirl without the wordmark. Artwork copyright 1999 Software in the Public Interest, Inc.",
+    "category": "brand or historical variant",
+    "brand_terms": "https://www.debian.org/logos/"
+  },
+  "os_deepin.png": {
+    "master": "reference/os_deepin.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_deepin.svg",
+    "identity": "deepin",
+    "visual_reference": "https://commons.wikimedia.org/wiki/File%3ADeepin_logo.svg",
+    "artwork": "Swirl mark. Retains the reference's high-contrast two-tone roundel.",
+    "category": "brand or historical variant"
+  },
+  "os_dragonfly.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "DragonFly BSD",
+    "visual_reference": "https://www.dragonflybsd.org/",
+    "artwork": "Winged dragonfly redrawn as a simplified symmetrical emblem.",
+    "category": "brand or historical variant"
+  },
+  "os_elementary.png": {
+    "master": "reference/os_elementary.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_elementary.svg",
+    "identity": "elementary OS",
+    "visual_reference": "https://elementary.io/brand",
+    "artwork": "Circular lowercase e logomark.",
+    "category": "brand or historical variant"
+  },
+  "os_endeavouros.png": {
+    "master": "reference/os_endeavouros.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_endeavouros.svg",
+    "identity": "EndeavourOS",
+    "visual_reference": "https://endeavouros.com/",
+    "artwork": "Swooping pointed triangular emblem.",
+    "category": "brand or historical variant"
+  },
+  "os_fatdog.png": {
+    "master": "reference/os_fatdog.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_fatdog.svg",
+    "identity": "Fatdog64",
+    "visual_reference": "https://distro.ibiblio.org/fatdog/web/",
+    "artwork": "Fatdog mascot face.",
+    "category": "brand or historical variant"
+  },
+  "os_fedora.png": {
+    "master": "reference/os_fedora.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_fedora.svg",
+    "identity": "Fedora",
+    "visual_reference": "https://fedoraproject.org/wiki/Logo",
+    "artwork": "Modern infinity-f and its rounded speech-bubble enclosure.",
+    "category": "brand or historical variant"
+  },
+  "os_freebsd.png": {
+    "master": "reference/os_freebsd.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_freebsd.svg",
+    "identity": "FreeBSD",
+    "visual_reference": "https://www.freebsd.org/logo/",
+    "artwork": "Horned sphere with tonal panels.",
+    "category": "brand or historical variant"
+  },
+  "os_frugalware.png": {
+    "master": "reference/os_frugalware.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_frugalware.svg",
+    "identity": "Frugalware",
+    "visual_reference": "https://www.frugalware.org/",
+    "artwork": "Archived Frugalware F with angular backing.",
+    "category": "brand or historical variant"
+  },
+  "os_gentoo.png": {
+    "master": "reference/os_gentoo.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_gentoo.svg",
+    "identity": "Gentoo Linux",
+    "visual_reference": "https://wiki.gentoo.org/wiki/Project:Artwork/Artwork",
+    "artwork": "Tilted lowercase g with its original depth and inner cutout.",
+    "category": "brand or historical variant"
+  },
+  "os_ghostbsd.png": {
+    "master": "reference/os_ghostbsd.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_ghostbsd.svg",
+    "identity": "GhostBSD",
+    "visual_reference": "https://www.ghostbsd.org/",
+    "artwork": "Script G.",
+    "category": "brand or historical variant"
+  },
+  "os_goofiboot.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Goofiboot",
+    "visual_reference": "https://github.com/clearlinux/clr-boot-manager",
+    "artwork": "Functional speed-and-boot symbol. The project reference identifies the loader family.",
+    "category": "functional symbol"
+  },
+  "os_gummiboot.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "gummiboot",
+    "visual_reference": "https://github.com/systemd/systemd/blob/main/docs/BOOT_LOADER_SPECIFICATION.md",
+    "artwork": "Functional rubber boot and bolt for the historical systemd-boot predecessor.",
+    "category": "functional symbol"
+  },
+  "os_haiku.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Haiku",
+    "visual_reference": "https://discuss.haiku-os.org/t/promotional-haiku-logos/13466",
+    "artwork": "H and three leaves, adapted from Haiku lettering and the community's square-logo approach.",
+    "category": "brand or historical variant"
+  },
+  "os_hwtest.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Hardware diagnostics",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html",
+    "artwork": "Functional chip and signal trace.",
+    "category": "functional symbol"
+  },
+  "os_kali.png": {
+    "master": "reference/os_kali.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_kali.svg",
+    "identity": "Kali Linux",
+    "visual_reference": "https://www.kali.org/docs/policy/trademark/",
+    "artwork": "Dragon profile from the Regular vector. Its finest lines have a narrow vector stroke for legibility.",
+    "category": "brand or historical variant"
+  },
+  "os_kaos.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "KaOS",
+    "visual_reference": "https://kaosx.us/media/guide.pdf",
+    "artwork": "Historical gear-and-S motif adapted from the KaOS installer wordmark.",
+    "category": "brand or historical variant"
+  },
+  "os_korora.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Korora",
+    "visual_reference": "https://commons.wikimedia.org/wiki/File%3AKorora_logo.png",
+    "artwork": "Overlapping loop emblem. The archive credits the Korora Project.",
+    "category": "brand or historical variant",
+    "brand_terms": "https://commons.wikimedia.org/wiki/File%3AKorora_logo.png"
+  },
+  "os_kubuntu.png": {
+    "master": "reference/os_kubuntu.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_kubuntu.svg",
+    "identity": "Kubuntu",
+    "visual_reference": "https://kubuntu.org/",
+    "artwork": "Kubuntu gear-and-roundel emblem.",
+    "category": "brand or historical variant"
+  },
+  "os_legacy.png": {
+    "master": "reference/os_legacy.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_legacy.svg",
+    "identity": "Legacy firmware boot",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html#icons",
+    "artwork": "Functional four-part boot marker.",
+    "category": "functional symbol"
+  },
+  "os_lfs.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Linux From Scratch",
+    "visual_reference": "https://www.linuxfromscratch.org/",
+    "artwork": "Puzzle-piece penguin head inspired by the project header.",
+    "category": "brand or historical variant"
+  },
+  "os_linux.png": {
+    "master": "reference/os_linux.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_linux.svg",
+    "identity": "Linux",
+    "visual_reference": "https://commons.wikimedia.org/wiki/File%3ATux.svg",
+    "artwork": "Larry Ewing's Tux mascot rendered from vector artwork.",
+    "category": "brand or historical variant"
+  },
+  "os_linuxmint.png": {
+    "master": "reference/os_linuxmint.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_linuxmint.svg",
+    "identity": "Linux Mint",
+    "visual_reference": "https://linuxmint.com/",
+    "artwork": "Rounded LM leaf monogram.",
+    "category": "brand or historical variant"
+  },
+  "os_lubuntu.png": {
+    "master": "reference/os_lubuntu.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_lubuntu.svg",
+    "identity": "Lubuntu",
+    "visual_reference": "https://git.lubuntu.me/Lubuntu/identity/raw/branch/master/lubuntu-identity-manual.pdf",
+    "artwork": "LXQt hummingbird roundel. Consult the Lubuntu brand terms before publishing a modified mark.",
+    "category": "brand or historical variant",
+    "brand_terms": "https://git.lubuntu.me/Lubuntu/identity/raw/branch/master/lubuntu-identity-manual.pdf"
+  },
+  "os_macos.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "macOS",
+    "visual_reference": "https://www.apple.com/os/macos/",
+    "artwork": "Apple silhouette with leaf and bite, drawn as a compact platform mark.",
+    "category": "brand or historical variant"
+  },
+  "os_mageia.png": {
+    "master": "reference/os_mageia.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_mageia.svg",
+    "identity": "Mageia",
+    "visual_reference": "https://www.mageia.org/en/about/media/",
+    "artwork": "Cauldron with rising bubbles.",
+    "category": "brand or historical variant"
+  },
+  "os_mandriva.png": {
+    "master": "reference/os_mandriva.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_mandriva.svg",
+    "vector_license": "http://creativecommons.org/licenses/by/3.0/",
+    "identity": "Mandriva Linux",
+    "visual_reference": "https://distrowatch.com/table.php?distribution=mandriva",
+    "artwork": "Archived star with an orbit.",
+    "category": "brand or historical variant"
+  },
+  "os_manjaro.png": {
+    "master": "reference/os_manjaro.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_manjaro.svg",
+    "identity": "Manjaro Linux",
+    "visual_reference": "https://manjaro.org/",
+    "artwork": "Three-part geometric M.",
+    "category": "brand or historical variant"
+  },
+  "os_mx.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "MX Linux",
+    "visual_reference": "https://commons.wikimedia.org/wiki/File%3AMX_LINUX_Logo.svg",
+    "artwork": "Circled mountain peaks and diagonal stroke.",
+    "category": "brand or historical variant"
+  },
+  "os_neon.png": {
+    "master": "reference/os_neon.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_neon.svg",
+    "identity": "KDE neon",
+    "visual_reference": "https://neon.kde.org/",
+    "artwork": "Concentric orbital mark.",
+    "category": "brand or historical variant"
+  },
+  "os_netbootxyz.png": {
+    "master": "reference/os_netbootxyz.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_netbootxyz.svg",
+    "identity": "netboot.xyz",
+    "visual_reference": "https://netboot.xyz/",
+    "artwork": "Project terminal emblem.",
+    "category": "brand or historical variant"
+  },
+  "os_netbsd.png": {
+    "master": "reference/os_netbsd.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_netbsd.svg",
+    "identity": "NetBSD",
+    "visual_reference": "https://www.netbsd.org/",
+    "artwork": "Flowing flag and diagonal pole.",
+    "category": "brand or historical variant"
+  },
+  "os_network.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Network boot",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html",
+    "artwork": "Functional linked-node network glyph.",
+    "category": "functional symbol"
+  },
+  "os_nixos-alt.png": {
+    "master": "reference/os_nixos-alt.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_nixos-alt.svg",
+    "identity": "NixOS alternate",
+    "visual_reference": "https://nixos.org/branding/",
+    "artwork": "Snowflake in a contrasting roundel.",
+    "category": "brand or historical variant"
+  },
+  "os_nixos.png": {
+    "master": "reference/os_nixos.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_nixos.svg",
+    "identity": "NixOS",
+    "visual_reference": "https://nixos.org/branding/",
+    "artwork": "Six-arrow snowflake.",
+    "category": "brand or historical variant"
+  },
+  "os_nobara.png": {
+    "master": "reference/os_nobara.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_nobara.svg",
+    "identity": "Nobara Linux",
+    "visual_reference": "https://nobaraproject.org/",
+    "artwork": "Nobara's angular N.",
+    "category": "brand or historical variant"
+  },
+  "os_oc.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "OpenCore alternate",
+    "visual_reference": "https://github.com/acidanthera/OpenCorePkg",
+    "artwork": "Terminal-style OC and arrow variant for the abbreviated loader name.",
+    "category": "brand or historical variant"
+  },
+  "os_openbsd.png": {
+    "master": "reference/os_openbsd.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_openbsd.svg",
+    "identity": "OpenBSD",
+    "visual_reference": "https://www.openbsd.org/artwork.html",
+    "artwork": "Puffy pufferfish with spines, face, and tail.",
+    "category": "brand or historical variant"
+  },
+  "os_opencore.png": {
+    "master": "reference/os_opencore.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_opencore.svg",
+    "identity": "OpenCore",
+    "visual_reference": "https://github.com/acidanthera/OpenCorePkg",
+    "artwork": "OpenCore picker-style ring.",
+    "category": "brand or historical variant"
+  },
+  "os_openmandriva.png": {
+    "master": "reference/os_openmandriva.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_openmandriva.svg",
+    "identity": "OpenMandriva",
+    "visual_reference": "https://www.openmandriva.org/",
+    "artwork": "Open ring with a crescent.",
+    "category": "brand or historical variant"
+  },
+  "os_opensuse.png": {
+    "master": "reference/os_opensuse.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_opensuse.svg",
+    "identity": "openSUSE",
+    "visual_reference": "https://github.com/openSUSE/distribution-logos",
+    "artwork": "Geeko with the openSUSE wordmark in a badge.",
+    "category": "brand or historical variant"
+  },
+  "os_parabola.png": {
+    "master": "reference/os_parabola.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_parabola.svg",
+    "vector_license": "https://projects.parabola.nu/paw.git/tree/COPYING",
+    "identity": "Parabola GNU/Linux-libre",
+    "visual_reference": "https://www.parabola.nu/",
+    "artwork": "Curved mountain peak and arch silhouette.",
+    "category": "brand or historical variant"
+  },
+  "os_parrot.png": {
+    "master": "reference/os_parrot.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_parrot.svg",
+    "identity": "Parrot Security",
+    "visual_reference": "https://www.parrotsec.org/",
+    "artwork": "Angular parrot head and wing.",
+    "category": "brand or historical variant"
+  },
+  "os_pcbsd.png": {
+    "master": "reference/os_pcbsd.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_pcbsd.svg",
+    "identity": "PC-BSD",
+    "visual_reference": "https://commons.wikimedia.org/wiki/File%3APC-BSD_logo.png",
+    "artwork": "Archived layered flame.",
+    "category": "brand or historical variant"
+  },
+  "os_pclinuxos.png": {
+    "master": "reference/os_pclinuxos.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_pclinuxos.svg",
+    "identity": "PCLinuxOS",
+    "visual_reference": "https://commons.wikimedia.org/wiki/File%3APCLinuxOS_logo.svg",
+    "artwork": "Archived PCLinuxOS wordmark in a compact roundel.",
+    "category": "brand or historical variant"
+  },
+  "os_phoenixos.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Phoenix OS (Chaozhuo)",
+    "visual_reference": "https://commons.wikimedia.org/wiki/File%3AOs-logo.svg",
+    "artwork": "Curved sunrise bands with an upward chevron, modeled on the archived Android-based product's mark.",
+    "category": "brand or historical variant",
+    "brand_terms": "https://commons.wikimedia.org/wiki/File%3AOs-logo.svg"
+  },
+  "os_pop.png": {
+    "master": "reference/os_pop.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_pop.svg",
+    "identity": "Pop!_OS",
+    "visual_reference": "https://system76.com/pop",
+    "artwork": "P and exclamation mark on a roundel.",
+    "category": "brand or historical variant"
+  },
+  "os_proxmox.png": {
+    "master": "reference/os_proxmox.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_proxmox.svg",
+    "identity": "Proxmox",
+    "visual_reference": "https://github.com/proxmox/.github/blob/main/Proxmox-logo-800-white.svg",
+    "artwork": "Interlocking X glyph from the wordmark.",
+    "category": "brand or historical variant"
+  },
+  "os_puppy.png": {
+    "master": "reference/os_puppy.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_puppy.svg",
+    "identity": "Puppy Linux",
+    "visual_reference": "https://puppylinux-woof-ce.github.io/",
+    "artwork": "Puppy mascot face.",
+    "category": "brand or historical variant"
+  },
+  "os_redhat.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Red Hat",
+    "visual_reference": "https://www.redhat.com/en/about/brand/standards/logo",
+    "artwork": "Standalone fedora hat with an angled band.",
+    "category": "brand or historical variant"
+  },
+  "os_refind.png": {
+    "master": "reference/os_refind.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_refind.svg",
+    "identity": "rEFInd",
+    "visual_reference": "https://www.rodsbooks.com/refind/themes.html",
+    "artwork": "Magnifier and arrow emblem used in the Regular icon set.",
+    "category": "brand or historical variant"
+  },
+  "os_refit.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "rEFIt",
+    "visual_reference": "https://refit.sourceforge.net/",
+    "artwork": "Functional disk and cycle arrows for the historical boot manager.",
+    "category": "functional symbol"
+  },
+  "os_remixos.png": {
+    "master": "reference/os_remixos.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_remixos.svg",
+    "identity": "Remix OS",
+    "visual_reference": "https://webcdn.jide.com/media/jide-os-product-introduction.pdf",
+    "artwork": "Archived script wordmark in a badge.",
+    "category": "brand or historical variant"
+  },
+  "os_rosa.png": {
+    "master": "reference/os_rosa.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_rosa.svg",
+    "vector_license": "http://creativecommons.org/licenses/by/3.0/",
+    "identity": "ROSA Linux",
+    "visual_reference": "https://commons.wikimedia.org/wiki/Category%3AROSA_Linux_logos",
+    "artwork": "Historical leaf emblem.",
+    "category": "brand or historical variant"
+  },
+  "os_sabayon.png": {
+    "master": "reference/os_sabayon.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_sabayon.svg",
+    "identity": "Sabayon Linux",
+    "visual_reference": "https://commons.wikimedia.org/wiki/File%3ASabayon_Linux_5.3_logo.svg",
+    "artwork": "Archived circular Sabayon emblem.",
+    "category": "brand or historical variant"
+  },
+  "os_siduction.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "siduction",
+    "visual_reference": "https://manual.siduction.org/siduction-manual_en.pdf",
+    "artwork": "Nine dots in a diamond, as shown in the project manual.",
+    "category": "brand or historical variant"
+  },
+  "os_slackware.png": {
+    "master": "reference/os_slackware.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_slackware.svg",
+    "identity": "Slackware",
+    "visual_reference": "https://commons.wikimedia.org/wiki/Category%3ASlackware_logos",
+    "artwork": "Underscored S signet.",
+    "category": "brand or historical variant"
+  },
+  "os_solus.png": {
+    "master": "reference/os_solus.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_solus.svg",
+    "identity": "Solus",
+    "visual_reference": "https://getsol.us/branding/",
+    "artwork": "Sailboat cutout.",
+    "category": "brand or historical variant"
+  },
+  "os_steam.png": {
+    "master": "reference/os_steam.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_steam.svg",
+    "vector_license": "http://creativecommons.org/licenses/by/3.0/",
+    "identity": "Steam and SteamOS",
+    "visual_reference": "https://store.steampowered.com/steamos/",
+    "artwork": "Valve's articulated Steam crank.",
+    "category": "brand or historical variant"
+  },
+  "os_suse.png": {
+    "master": "reference/os_suse.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_suse.svg",
+    "identity": "SUSE",
+    "visual_reference": "https://brand.suse.com/",
+    "artwork": "Geeko with the SUSE wordmark in a badge.",
+    "category": "brand or historical variant"
+  },
+  "os_systemd-boot.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "systemd-boot",
+    "visual_reference": "https://systemd.io/",
+    "artwork": "Functional terminal prompt for the boot manager.",
+    "category": "functional symbol"
+  },
+  "os_systemd.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "systemd",
+    "visual_reference": "https://systemd.io/",
+    "artwork": "D and baseline associated with systemd branding.",
+    "category": "brand or historical variant"
+  },
+  "os_tails.png": {
+    "master": "reference/os_tails.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_tails.svg",
+    "identity": "Tails",
+    "visual_reference": "https://tails.net/",
+    "artwork": "Tails logo with the USB tail and onion motif.",
+    "category": "brand or historical variant"
+  },
+  "os_ubuntu.png": {
+    "master": "reference/os_ubuntu.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_ubuntu.svg",
+    "identity": "Ubuntu",
+    "visual_reference": "https://design.ubuntu.com/brand",
+    "artwork": "Circle of Friends, using the recognizable three-node circular rendition.",
+    "category": "brand or historical variant"
+  },
+  "os_ubuntubudgie.png": {
+    "master": "reference/os_ubuntubudgie.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_ubuntubudgie.svg",
+    "identity": "Ubuntu Budgie",
+    "visual_reference": "https://ubuntubudgie.org/",
+    "artwork": "Three curled Budgie shapes.",
+    "category": "brand or historical variant"
+  },
+  "os_ubuntudde.png": {
+    "master": "reference/os_ubuntudde.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_ubuntudde.svg",
+    "identity": "UbuntuDDE",
+    "visual_reference": "https://ubuntudde.com/",
+    "artwork": "Three-node UbuntuDDE wireframe.",
+    "category": "brand or historical variant"
+  },
+  "os_ubuntugnome.png": {
+    "master": "reference/os_ubuntugnome.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_ubuntugnome.svg",
+    "identity": "Ubuntu GNOME",
+    "visual_reference": "https://wiki.ubuntu.com/UbuntuGNOME/Artwork",
+    "artwork": "Archived angular Ubuntu GNOME monogram.",
+    "category": "brand or historical variant"
+  },
+  "os_ubuntugnome_alt.png": {
+    "master": "reference/os_ubuntugnome_alt.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_ubuntugnome_alt.svg",
+    "identity": "Ubuntu GNOME alternate",
+    "visual_reference": "https://wiki.ubuntu.com/UbuntuGNOME/Artwork",
+    "artwork": "GNOME footprint variation.",
+    "category": "brand or historical variant"
+  },
+  "os_ubuntumate.png": {
+    "master": "reference/os_ubuntumate.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_ubuntumate.svg",
+    "identity": "Ubuntu MATE",
+    "visual_reference": "https://ubuntu-mate.org/",
+    "artwork": "Circle with three arrow tips.",
+    "category": "brand or historical variant"
+  },
+  "os_ubuntustudio.png": {
+    "master": "reference/os_ubuntustudio.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_ubuntustudio.svg",
+    "identity": "Ubuntu Studio",
+    "visual_reference": "https://ubuntustudio.org/",
+    "artwork": "Concentric arcs with gaps and dots.",
+    "category": "brand or historical variant"
+  },
+  "os_ultramarine.png": {
+    "master": "reference/os_ultramarine.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_ultramarine.svg",
+    "identity": "Ultramarine Linux",
+    "visual_reference": "https://ultramarine-linux.org/",
+    "artwork": "Wave silhouette in a roundel.",
+    "category": "brand or historical variant"
+  },
+  "os_unknown.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Unknown system",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html#icons",
+    "artwork": "Functional hexagonal question-mark glyph.",
+    "category": "functional symbol"
+  },
+  "os_vmware.png": {
+    "master": "reference/os_vmware.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_vmware.svg",
+    "identity": "VMware",
+    "visual_reference": "https://commons.wikimedia.org/wiki/Category%3AVMware_logos",
+    "artwork": "VMware-style interlocking square product pictogram.",
+    "category": "brand or historical variant"
+  },
+  "os_void.png": {
+    "master": "reference/os_void.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_void.svg",
+    "identity": "Void Linux",
+    "visual_reference": "https://voidlinux.org/",
+    "artwork": "Open ring with a central hub.",
+    "category": "brand or historical variant"
+  },
+  "os_win.png": {
+    "master": "reference/os_win.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_win.svg",
+    "identity": "Classic Windows",
+    "visual_reference": "https://commons.wikimedia.org/wiki/Category:Microsoft_Windows_logos",
+    "artwork": "Classic wavy four-pane flag.",
+    "category": "brand or historical variant"
+  },
+  "os_win8-alt1.png": {
+    "master": "reference/os_win8-alt1.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_win8-alt1.svg",
+    "identity": "Windows 8 alternate 1",
+    "visual_reference": "https://commons.wikimedia.org/wiki/Category:Windows_8_logos",
+    "artwork": "Perspective panes, alternate spacing and silhouette.",
+    "category": "brand or historical variant"
+  },
+  "os_win8-alt2.png": {
+    "master": "reference/os_win8-alt2.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_win8-alt2.svg",
+    "identity": "Windows 8 alternate 2",
+    "visual_reference": "https://commons.wikimedia.org/wiki/Category:Windows_8_logos",
+    "artwork": "Perspective panes with alternate pane widths.",
+    "category": "brand or historical variant"
+  },
+  "os_win8.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Windows 8",
+    "visual_reference": "https://commons.wikimedia.org/wiki/Category:Windows_8_logos",
+    "artwork": "Skewed window with four separate panes.",
+    "category": "brand or historical variant"
+  },
+  "os_windows-alt.png": {
+    "master": "reference/os_windows-alt.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_windows-alt.svg",
+    "identity": "Windows alternate",
+    "visual_reference": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+    "artwork": "Four square panes in graduated tones.",
+    "category": "brand or historical variant"
+  },
+  "os_windows.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "identity": "Windows",
+    "visual_reference": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+    "artwork": "Current flat four-square mark.",
+    "category": "brand or historical variant"
+  },
+  "os_xubuntu.png": {
+    "master": "reference/os_xubuntu.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_xubuntu.svg",
+    "identity": "Xubuntu",
+    "visual_reference": "https://xubuntu.org/",
+    "artwork": "Mouse-head emblem.",
+    "category": "brand or historical variant"
+  },
+  "os_zorin.png": {
+    "master": "reference/os_zorin.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/os_zorin.svg",
+    "identity": "Zorin OS",
+    "visual_reference": "https://zorin.com/press/",
+    "artwork": "Angular Z in a layered badge.",
+    "category": "brand or historical variant"
+  },
+  "tool_apple_rescue.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "tool_fwupdate.png": {
+    "master": "reference/tool_fwupdate.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/tool_fwupdate.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "tool_memtest.png": {
+    "master": "reference/tool_memtest.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/tool_memtest.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "tool_mok_tool.png": {
+    "master": "reference/tool_mok_tool.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/tool_mok_tool.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "tool_netboot.png": {
+    "master": "reference/tool_netboot.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/tool_netboot.svg",
+    "vector_license": "http://creativecommons.org/licenses/by/3.0/",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "tool_part.png": {
+    "master": "reference/tool_part.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/tool_part.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "tool_rescue.png": {
+    "master": "reference/tool_rescue.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/tool_rescue.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "tool_shell.png": {
+    "master": "reference/tool_shell.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/small/tool_shell.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "tool_windows_rescue.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "vol_external.png": {
+    "master": "reference/vol_external.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/vol_external.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "vol_internal.png": {
+    "master": "original-glyphs.json",
+    "method": "hand-drawn SVG",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "vol_net.png": {
+    "master": "reference/vol_net.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/vol_net.svg",
+    "vector_license": "http://creativecommons.org/licenses/by/3.0/",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  },
+  "vol_optical.png": {
+    "master": "reference/vol_optical.svg",
+    "method": "adapted Regular SVG",
+    "upstream_path": "src/svg/big/vol_optical.svg",
+    "category": "functional symbol",
+    "visual_reference": "https://www.rodsbooks.com/refind/configfile.html"
+  }
+}
